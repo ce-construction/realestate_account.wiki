@@ -1,6 +1,6 @@
 # Introduction
 # Setup
-### ## Customer List
+### Customer List
 ## Plot / Unit List
 ## Projects
 ## Installment
