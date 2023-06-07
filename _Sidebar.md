@@ -1,4 +1,4 @@
-## [Introduction](https://github.com/ce-construction/realestate_account/wiki/Introduction)
+## Introduction
 ## Setup
 - Customer List
 - Plot / Unit List
