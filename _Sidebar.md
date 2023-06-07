@@ -1,9 +1,9 @@
 # Introduction
 # Setup
-### Customer List
-## Plot / Unit List
-## Projects
-## Installment
+Customer List
+Plot / Unit List
+Projects
+Installment
 # Entry
 ## Booking
 ## Customer Payment
