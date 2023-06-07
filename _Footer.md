@@ -1,1 +1,1 @@
-<div style="text-align:center;">Real estate Account Management System</div>
+<div style="text-align: center;">Real estate Account Management System</div>
