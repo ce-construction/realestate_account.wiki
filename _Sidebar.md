@@ -1,18 +1,18 @@
-# Introduction
-# Setup
+## Introduction
+## Setup
 - Customer List
-Plot / Unit List
-Projects
-Installment
-# Entry
-## Booking
-## Customer Payment
-# Recovery Schedule
+- Plot / Unit List
+- Projects
+- Installment
+## Entry
+- Booking
+- Customer Payment
 ## Recovery Schedule
-# Summary Reports
-## Aging Report
-## Forecast Report
-## Customer Booking & Payment
-## Project Wise Remaining
-# Detailed Report
-## Installment Wise Detail Receivable Report
+- Recovery Schedule
+## Summary Reports
+- Aging Report
+- Forecast Report
+- Customer Booking & Payment
+- Project Wise Remaining
+## Detailed Report
+- Installment Wise Detail Receivable Report
