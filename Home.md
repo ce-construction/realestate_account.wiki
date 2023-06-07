@@ -6,5 +6,5 @@ Realestate Account which helps to manage the record of projects, houses, plots, 
 
 _Flow Chart of Recovery Schedule_
 
-![image](https://github.com/ce-construction/realestate_account/assets/64308806/a791a890-c3b0-44da-8e48-2fa080092583)
+<div style="text-align: center;"><img src="https://github.com/ce-construction/realestate_account/assets/64308806/a791a890-c3b0-44da-8e48-2fa080092583" width="750"></div>
 
